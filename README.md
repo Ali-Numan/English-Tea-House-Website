@@ -6,7 +6,7 @@ A multi-page static website for **English Tea House**, a cosy English style tea 
 
 1. [Ali Numan] - [26F-3050]
 2. [Muhammad Abdullah] - [26F-3053]
-3. [Muhammad Rafay] - [26F-3065]
+3. [Muhammed Rafay] - [26F-3065]
 
 ## Project Description
 
